@@ -11,7 +11,6 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    // Form submission logic would go here
     alert('Thank you for your message! We will get back to you soon.')
     setFormData({ name: '', email: '', message: '' })
   }
@@ -24,10 +23,10 @@ export default function Contact() {
   }
 
   const socialLinks = [
-    { name: 'GitHub', href: 'https://github.com/adg' },
-    { name: 'LinkedIn', href: 'https://linkedin.com/company/adg' },
-    { name: 'Twitter', href: 'https://twitter.com/adg' },
-    { name: 'Instagram', href: 'https://instagram.com/adg' },
+    { name: 'GitHub', href: '' },
+    { name: 'LinkedIn', href: '' },
+    { name: 'Twitter', href: '' },
+    { name: 'Instagram', href: '' },
   ]
 
   return (
@@ -40,7 +39,6 @@ export default function Contact() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-        {/* Contact Form */}
         <Card className="p-8">
           <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">Send us a message</h2>
           <form onSubmit={handleSubmit} className="space-y-6">
@@ -106,7 +104,7 @@ export default function Contact() {
               <div>
                 <h3 className="text-sm font-medium text-gray-500 dark:text-gray-400 mb-1">Email</h3>
                 <a
-                  href="mailto:contact@adg.edu"
+                  href="mailto:"
                   className="text-lg text-gray-900 dark:text-white hover:text-gray-700 dark:hover:text-gray-300 transition-colors"
                 >
                   contact@adg.edu
